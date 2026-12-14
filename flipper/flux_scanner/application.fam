@@ -1,0 +1,10 @@
+App(
+    appid="flux_scanner",
+    name="Flux Scanner",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flux_scanner_app",
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="Receive-only hopping scanner over 425-450.5 MHz (Rabbit Labs Flux Capacitor range). Prefers the external CC1101, falls back to the internal radio.",
+    fap_version="1.0",
+)

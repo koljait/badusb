@@ -1,0 +1,10 @@
+App(
+    appid="rf_survey_starter",
+    name="RF Survey Starter",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rf_survey_starter_app",
+    stack_size=2 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="Minimal starter app scaffolded with uFBT; displays text on screen.",
+    fap_version="0.1",
+)
